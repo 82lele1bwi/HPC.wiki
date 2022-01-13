@@ -3,5 +3,5 @@
 * [Problemstellung](./Problemstellung)
 * [Lösungsansatz ](./Lösungsansatz)
 * [Implementierung ](./Implementierung)
-* [Bewertung](./Bewertung)
+* [Bewertung des Ansatzes](./Bewertung)
 * [Fazit](./Fazit)
