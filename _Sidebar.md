@@ -3,5 +3,6 @@
 * [Problemstellung](./Problemstellung)
 * [Lösungsansatz ](./Lösungsansatz)
 * [Implementierung ](./Implementierung)
+    * [Parallelisierung und Compiler-Optimierung](./parallelisierungoptimierung)
 * [Bewertung des Ansatzes](./Bewertung)
 * [Fazit](./Fazit)
